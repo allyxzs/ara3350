@@ -1,0 +1,10 @@
+name: ara3350
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Statistics & Averages Explorer — explores data sets term by term: nth term, running sum, average and what comes next (ARA 3350, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3350:
+    main: src/main.cr
